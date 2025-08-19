@@ -1,4 +1,4 @@
-#Largest Number Finder
+# Largest Number Finder
 ## Description
 
 This Java program finds the largest integer from a sequence of numbers entered by the user. The program reads integers until it encounters a zero (0), which serves as the termination signal.
